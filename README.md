@@ -152,3 +152,9 @@ pytest -q
 Basado en [unofficial-livecounts-api](https://github.com/jonaskahn/unofficial-livecounts-api), de
 Jonas Kahn, bajo licencia MIT. La versión 2 reescribe la librería y agrega el tablero.
 Licencia: [MIT](LICENSE).
+
+## Autor de la versión 2
+
+**Martín Zapana Berrospi** — Estudiante de Ingeniería de Sistemas y Bachiller en Ciencias con mención en Matemática, Universidad Nacional de Ingeniería (UNI).
+
+[Portafolio](https://www.martinzapana.com) · [LinkedIn](https://www.linkedin.com/in/martin-eduardo-zapana-berrospi/) · [GitHub](https://github.com/MartinZapanaBerrospi)
